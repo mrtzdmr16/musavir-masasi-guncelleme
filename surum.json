@@ -1,11 +1,11 @@
 {
  "payload": {
-  "surum": "1.9.8",
-  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.8/MusavirMasasi_Kurulum_1.9.8.exe",
-  "sha256": "085bce1d7731a786df5b70a203bc12b4f7e8785ebcf908aed21765e0da555aeb",
-  "boyut": 230444894,
-  "notlar": "Surum 1.9.8: E-Stajyer Egitim buyuk icerik genislemesi (120+ yeni konu anlatimi ve gecmis donem Yeterlilik sinav sorulari, cozum aciklamalariyla) ve stajyerlere gonderilebilen ucretsiz cep uygulamasi baglantisi (staj.musavirmasasi.com).",
-  "tarih": "2026-11-26"
+  "surum": "1.9.9",
+  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.9/MusavirMasasi_Kurulum_1.9.9.exe",
+  "sha256": "54a32b044f15554be2a441ff2c0cadffc06902bcb99f24da3384b30b6d4ce068",
+  "boyut": 231328660,
+  "notlar": "KDV İade Listeleri: İndirilecek, yüklenilen, ihraç kayıtlı satış ve 301/338 ihracat satış listeleri GİB İnternet VD biçiminde (.xls) tek tıkla üretilir; işlenen alış/satış faturalarından otomatik dolar, GÇB/GTİP/tarih düzenlenebilir. Ayarlar sayfası artık kaydırılabilir.",
+  "tarih": "2026-11-29"
  },
- "imza": "n8M-n94Tgj9zXc4tfG04U4ZrjnqOugFVR5bBqU6V6hr4_9SyruwPHVPqbz22CSl19kYzHAoV06qM1kTOBH-JDg"
+ "imza": "IRgAatMAQ7vl3UMMERFkLHGxXk9gfoHqT1fR_ITqYPqeYNB7D293NFc70vsw3ZB5h1gRz-jQeLbz3jX8QcHWAg"
 }

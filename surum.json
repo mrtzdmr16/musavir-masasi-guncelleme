@@ -1,11 +1,11 @@
 {
  "payload": {
-  "surum": "1.9.10",
-  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.10/MusavirMasasi_Kurulum_1.9.10.exe",
-  "sha256": "c6f47bea0ca3632052f9e458040950b212fe320f59eb47f4412d194123afbde1",
-  "boyut": 231475591,
-  "notlar": "Cevrimdisi yapay zeka (Ollama): fis/fatura okuma ve bilgilendirme notlari internet olmadan, verileriniz cihazdan hic cikmadan hazirlanabilir; tek tikla kurulum ve model indirme. Yeni Mukellef Bilgi Notu modulu: firmanin mizan ve belge verilerinden musteriye bilgilendirme notu (Ollama / EVREN / Claude secmeli). Buro Yonetimi'nde mukellefleri dogrudan Luca'dan getirme. Fis Fotografi Okuyucu ekrani artik tam kaydirilabiliyor.",
-  "tarih": "2026-11-30"
+  "surum": "1.9.11",
+  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.11/MusavirMasasi_Kurulum_1.9.11.exe",
+  "sha256": "f83939f7d039888efcba6c603ee9670d7d57af680b191c141d10df1cdb88ba70",
+  "boyut": 231532531,
+  "notlar": "PDF Sayfalari Ayikla/Kaldir artik gorsel: PDF'i ekleyince her sayfa ayri kucuk resim gelir, istemediginizi kosedeki carpiyla ya da numara yazip silersiniz, kalanindan yeni PDF kaydedilir (Sayfalari Kaldir ile tek araca birlesti). Ters bakiye kontrolu: satici (320) gibi hesaplar ters (bekleyenin tersi) bakiye verince, ayni cari baska hesapta varsa otomatik oraya onerir. Ters Bakiye penceresi kucultuldugunde alttaki dugmeler artik gorunur kalir.",
+  "tarih": "2026-12-03"
  },
- "imza": "dGOimmyl-Vc__4L8nm4lasysSIkisPEcZ3Udnojn7wWFSZkbbR5Todk1p2GYim0JLoZBlEK_4BXOE0CagU7mDg"
+ "imza": "p6jzSWfguVlWirDJnFwp1OMV1JsTKKQDPUhxWql2RgP-0VB1yOSC5SMm5SRzju0Qa2bQ4HOd0WLBifs5I0bBAw"
 }

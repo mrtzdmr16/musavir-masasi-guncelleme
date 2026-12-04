@@ -1,11 +1,11 @@
 {
  "payload": {
-  "surum": "1.9.11",
-  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.11/MusavirMasasi_Kurulum_1.9.11.exe",
-  "sha256": "f83939f7d039888efcba6c603ee9670d7d57af680b191c141d10df1cdb88ba70",
-  "boyut": 231532531,
-  "notlar": "PDF Sayfalari Ayikla/Kaldir artik gorsel: PDF'i ekleyince her sayfa ayri kucuk resim gelir, istemediginizi kosedeki carpiyla ya da numara yazip silersiniz, kalanindan yeni PDF kaydedilir (Sayfalari Kaldir ile tek araca birlesti). Ters bakiye kontrolu: satici (320) gibi hesaplar ters (bekleyenin tersi) bakiye verince, ayni cari baska hesapta varsa otomatik oraya onerir. Ters Bakiye penceresi kucultuldugunde alttaki dugmeler artik gorunur kalir.",
-  "tarih": "2026-12-03"
+  "surum": "1.9.12",
+  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.12/MusavirMasasi_Kurulum_1.9.12.exe",
+  "sha256": "17b3ae3a9345f1134ff8da1ab36d4529bd32de09dced45d71af7d393f21131df",
+  "boyut": 231543157,
+  "notlar": "Kronos Fatura Isleme iyilestirmeleri: makine/demirbas bakim-onariminda artik yanlislikla 'binek/ticari' sorulmuyor; Program gorusu satirina tiklayinca hesap dogrudan secilir; yeni hesap eklerken ust hesabin altindaki mevcut kodlar gosterilir (yanlis/cakisan kod acmayi onler); 'Tek tusla isle' cekilmis donemde tekrar GIB sorgulamaz (daha hizli); telefon faturalarinda OIV/diger KDV disi vergiler KKEG'e (689) yazilir; hesabi bos/eksik fatura toplu fis kesimini kilitlemez, o fatura atlanir ve gerisi kesilir; ekran hiz iyilestirmesi ve Araclar menusu sadelestirildi.",
+  "tarih": "2026-12-05"
  },
- "imza": "p6jzSWfguVlWirDJnFwp1OMV1JsTKKQDPUhxWql2RgP-0VB1yOSC5SMm5SRzju0Qa2bQ4HOd0WLBifs5I0bBAw"
+ "imza": "cIHF9xnZKKHQBVMf7nPW1oYvopiV7IaxETRKmHPBxySEz6ZvlXaY11_l08L6WXJPClY9oWHHJvKn27XPYI7uBQ"
 }

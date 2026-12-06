@@ -1,11 +1,11 @@
 {
  "payload": {
-  "surum": "1.9.13",
-  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.13/MusavirMasasi_Kurulum_1.9.13.exe",
-  "sha256": "c09d1a732f23d29debc008c7d0d4132b5a8fc294ec0ab60188595142a7969b3d",
-  "boyut": 231560427,
-  "notlar": "Cek Isleme'ye Ciro eklendi: portfoydeki alinan cekler saticiya cirolanip fisi kesilir (cari borc / 101 alacak), daha once kaydi yapilmis cekler de cirolanabilir. Ayarlar'a Destek Paketi: hata gunlugu ve sistem bilgisini tek tikla .zip yapip paylasma (sifre/veri icermez). Veritabani dayanikligi: WAL modu ve gunluk otomatik yedek ile ani kapanma/coklu erisimde bozulmaya karsi koruma.",
+  "surum": "1.9.14",
+  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.14/MusavirMasasi_Kurulum_1.9.14.exe",
+  "sha256": "1ef26fd6148ec2ca797ba4b039d622381a8218c6b7a015eb128ef0bcfd2f806a",
+  "boyut": 231805425,
+  "notlar": "Yeni: İş Takibi — ağda birlikte çalışan bürolarda yöneticiler kişilere iş atar (firma, konu, son tarih); herkes yalnız kendi işini görür, yöneticiler tek panoda hepsini. Atama, son tarih ve tamamlanma bildirimleri. Ayrıca bazı bilgisayarlarda program içi güncelleme \"sertifika doğrulanamadı\" hatası veriyordu; düzeltildi (güvenlik doğrulaması korundu).",
   "tarih": "2026-12-06"
  },
- "imza": "b6p8xqfl0_9zAplH0y_Me_Yw3TN-uXvDce37DDhoEKlokF7Vry_SBRqswDrFR8k7oKP-icj2HAeAWNf6kmc8BQ"
+ "imza": "yI661avnXB7ZhPye_J227uhohici9tTAdBH4XS6uyAwPpS4-0sQL1XO2Eu2CXMSe_OJJ_1HLF0TUEpaVRnVrAQ"
 }

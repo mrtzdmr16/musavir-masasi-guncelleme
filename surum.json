@@ -1,11 +1,11 @@
 {
  "payload": {
-  "surum": "1.9.12",
-  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.12/MusavirMasasi_Kurulum_1.9.12.exe",
-  "sha256": "17b3ae3a9345f1134ff8da1ab36d4529bd32de09dced45d71af7d393f21131df",
-  "boyut": 231543157,
-  "notlar": "Kronos Fatura Isleme iyilestirmeleri: makine/demirbas bakim-onariminda artik yanlislikla 'binek/ticari' sorulmuyor; Program gorusu satirina tiklayinca hesap dogrudan secilir; yeni hesap eklerken ust hesabin altindaki mevcut kodlar gosterilir (yanlis/cakisan kod acmayi onler); 'Tek tusla isle' cekilmis donemde tekrar GIB sorgulamaz (daha hizli); telefon faturalarinda OIV/diger KDV disi vergiler KKEG'e (689) yazilir; hesabi bos/eksik fatura toplu fis kesimini kilitlemez, o fatura atlanir ve gerisi kesilir; ekran hiz iyilestirmesi ve Araclar menusu sadelestirildi.",
-  "tarih": "2026-12-05"
+  "surum": "1.9.13",
+  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.13/MusavirMasasi_Kurulum_1.9.13.exe",
+  "sha256": "c09d1a732f23d29debc008c7d0d4132b5a8fc294ec0ab60188595142a7969b3d",
+  "boyut": 231560427,
+  "notlar": "Cek Isleme'ye Ciro eklendi: portfoydeki alinan cekler saticiya cirolanip fisi kesilir (cari borc / 101 alacak), daha once kaydi yapilmis cekler de cirolanabilir. Ayarlar'a Destek Paketi: hata gunlugu ve sistem bilgisini tek tikla .zip yapip paylasma (sifre/veri icermez). Veritabani dayanikligi: WAL modu ve gunluk otomatik yedek ile ani kapanma/coklu erisimde bozulmaya karsi koruma.",
+  "tarih": "2026-12-06"
  },
- "imza": "cIHF9xnZKKHQBVMf7nPW1oYvopiV7IaxETRKmHPBxySEz6ZvlXaY11_l08L6WXJPClY9oWHHJvKn27XPYI7uBQ"
+ "imza": "b6p8xqfl0_9zAplH0y_Me_Yw3TN-uXvDce37DDhoEKlokF7Vry_SBRqswDrFR8k7oKP-icj2HAeAWNf6kmc8BQ"
 }

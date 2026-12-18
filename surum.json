@@ -1,11 +1,11 @@
 {
  "payload": {
-  "surum": "1.9.14",
-  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.14/MusavirMasasi_Kurulum_1.9.14.exe",
-  "sha256": "1ef26fd6148ec2ca797ba4b039d622381a8218c6b7a015eb128ef0bcfd2f806a",
-  "boyut": 231805425,
-  "notlar": "Yeni: İş Takibi — ağda birlikte çalışan bürolarda yöneticiler kişilere iş atar (firma, konu, son tarih); herkes yalnız kendi işini görür, yöneticiler tek panoda hepsini. Atama, son tarih ve tamamlanma bildirimleri. Ayrıca bazı bilgisayarlarda program içi güncelleme \"sertifika doğrulanamadı\" hatası veriyordu; düzeltildi (güvenlik doğrulaması korundu).",
-  "tarih": "2026-12-06"
+  "surum": "1.9.15",
+  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.15/MusavirMasasi_Kurulum_1.9.15.exe",
+  "sha256": "21d963e6cba6c1a86a21d53f90b14d39f43424b9f97180fac0340fb53a9cbbc2",
+  "boyut": 231805451,
+  "notlar": "2 No'lu KDV (tevkifat) beyannamesinin son günü ayın 25'i olarak düzeltildi (önceden 26 idi; 26 hafta sonuna denk geldiğinde bir sonraki iş gününe kayıyordu). Düzeltme Beyan Takvimi, Firma Merkezi, ana sayfadaki Yaklaşan beyan listesi ve bildirimlere yansır. Muhtasar ve Damga son günü ayın 26'sıdır; tatile denk geldiğinde doğru biçimde kaydırılır.",
+  "tarih": "2026-12-18"
  },
- "imza": "yI661avnXB7ZhPye_J227uhohici9tTAdBH4XS6uyAwPpS4-0sQL1XO2Eu2CXMSe_OJJ_1HLF0TUEpaVRnVrAQ"
+ "imza": "pJhgH4Ma8kvFI7EXVKhUbNm73rKQg5zu-aYsFN6RY3aEk4eTZb4S_nx0djbc7bBgy2iMj-AHO275didqpWLmCQ"
 }

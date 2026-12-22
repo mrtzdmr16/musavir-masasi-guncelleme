@@ -1,11 +1,11 @@
 {
  "payload": {
-  "surum": "1.9.15",
-  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.15/MusavirMasasi_Kurulum_1.9.15.exe",
-  "sha256": "21d963e6cba6c1a86a21d53f90b14d39f43424b9f97180fac0340fb53a9cbbc2",
-  "boyut": 231805451,
-  "notlar": "2 No'lu KDV (tevkifat) beyannamesinin son günü ayın 25'i olarak düzeltildi (önceden 26 idi; 26 hafta sonuna denk geldiğinde bir sonraki iş gününe kayıyordu). Düzeltme Beyan Takvimi, Firma Merkezi, ana sayfadaki Yaklaşan beyan listesi ve bildirimlere yansır. Muhtasar ve Damga son günü ayın 26'sıdır; tatile denk geldiğinde doğru biçimde kaydırılır.",
-  "tarih": "2026-12-18"
+  "surum": "1.9.16",
+  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.16/MusavirMasasi_Kurulum_1.9.16.exe",
+  "sha256": "4338d7c97ce6d3737d53aa1cb3ff741d1ae0cb59902648f54aad1e9bc0b86875",
+  "boyut": 232501927,
+  "notlar": "Ana sayfada Büro Yönetimi bölümüne yakında kullanıma açılacak Mükellef Verileri modülünün kartı eklendi. Bu modülle mükellefleriniz e-defter, mizan ve diğer dosyalarını uçtan uca şifreli olarak gönderecek, paket açılınca kontrol raporu otomatik hazırlanacak; mükellef de vergi levhası, beyanname, mizan gibi belgeleri Belge Dolabı'ndan kendisi çekebilecek. Modül şimdilik kapalıdır; açıldığında güncellemeyle duyurulacak.",
+  "tarih": "2026-12-23"
  },
- "imza": "pJhgH4Ma8kvFI7EXVKhUbNm73rKQg5zu-aYsFN6RY3aEk4eTZb4S_nx0djbc7bBgy2iMj-AHO275didqpWLmCQ"
+ "imza": "estndALR-z7YfhhtRKUd0BsZTU9Hv74SbDDe0yOgUbyfLzbRWSaPVupsUOgS-Mb5lwvG0I2cOfk0L_zDKKbRDQ"
 }

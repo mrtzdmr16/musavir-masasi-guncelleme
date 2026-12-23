@@ -1,11 +1,11 @@
 {
  "payload": {
-  "surum": "1.9.16",
-  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.16/MusavirMasasi_Kurulum_1.9.16.exe",
-  "sha256": "4338d7c97ce6d3737d53aa1cb3ff741d1ae0cb59902648f54aad1e9bc0b86875",
-  "boyut": 232501927,
-  "notlar": "Ana sayfada Büro Yönetimi bölümüne yakında kullanıma açılacak Mükellef Verileri modülünün kartı eklendi. Bu modülle mükellefleriniz e-defter, mizan ve diğer dosyalarını uçtan uca şifreli olarak gönderecek, paket açılınca kontrol raporu otomatik hazırlanacak; mükellef de vergi levhası, beyanname, mizan gibi belgeleri Belge Dolabı'ndan kendisi çekebilecek. Modül şimdilik kapalıdır; açıldığında güncellemeyle duyurulacak.",
-  "tarih": "2026-12-23"
+  "surum": "1.9.17",
+  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.17/MusavirMasasi_Kurulum_1.9.17.exe",
+  "sha256": "ae5833d008365186a094e89bfc7cb1e614c4c761bd6fee74b676753d568cc584",
+  "boyut": 232659720,
+  "notlar": "Yeni ana sayfa: Fatura işle, Banka ekstresi ve Fiş fotoğrafı en üstte. Bekleyen mükelleflerinizi ana sayfadan tek tıkla işaretleyebilir, en yakın beyan gününü büyük kartta görebilirsiniz.\nYeni sol menü: Bölümler Günlük işler, Ay sonu, Büro, Araçlar ve Bilgi olarak gruplandı; grup başlığına tıklayınca açılıp kapanır.\nAraç ara (Ctrl+K): Programdaki bütün araçlar tek listede; adını yazıp Enter'a basmanız yeterli.\nYeni Beyanname Takvimi: Aylık takvim görünümü geldi; bir güne tıklayınca o günün beyan ve ödemeleri açılır. Liste görünümü de duruyor.\nTevkifatlı alış faturası: Fişte satıcıya ödenen KDV ile sorumlu sıfatıyla KDV artık ayrı 191 satırlarına yazılır.\nBinek/ticari sorusu: Faturanın bütün kalemleri stok hesabına gidiyorsa (örneğin yedek parça alışı) artık sorulmaz.\nSGK 2026: Prime esas kazanç üst sınırı 297.270 TL, işveren kısa vade oranı %2,25 ve uzun vade oranı %12 olarak düzeltildi. İşçilik ve teşvik hesaplarınızı bu oranlarla yeniden kontrol edin.\nHız ve görünüm: Ayarlar daha hızlı açılır, sayfa değişirken eski yazı ekranda kalmaz, açık/koyu mod geçişinde renkler tam değişir.",
+  "tarih": "2026-12-24"
  },
- "imza": "estndALR-z7YfhhtRKUd0BsZTU9Hv74SbDDe0yOgUbyfLzbRWSaPVupsUOgS-Mb5lwvG0I2cOfk0L_zDKKbRDQ"
+ "imza": "uRgvlVlVhmXeds9TocRrsGqmJsRBNuLe_sfmPMB7OvfIRb_4JShmr3ApVIlm5Yb16P6ETXtTBOxtTH4i1HmdDA"
 }

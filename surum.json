@@ -1,11 +1,11 @@
 {
  "payload": {
-  "surum": "1.9.17",
-  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.17/MusavirMasasi_Kurulum_1.9.17.exe",
-  "sha256": "ae5833d008365186a094e89bfc7cb1e614c4c761bd6fee74b676753d568cc584",
-  "boyut": 232659720,
-  "notlar": "Yeni ana sayfa: Fatura işle, Banka ekstresi ve Fiş fotoğrafı en üstte. Bekleyen mükelleflerinizi ana sayfadan tek tıkla işaretleyebilir, en yakın beyan gününü büyük kartta görebilirsiniz.\nYeni sol menü: Bölümler Günlük işler, Ay sonu, Büro, Araçlar ve Bilgi olarak gruplandı; grup başlığına tıklayınca açılıp kapanır.\nAraç ara (Ctrl+K): Programdaki bütün araçlar tek listede; adını yazıp Enter'a basmanız yeterli.\nYeni Beyanname Takvimi: Aylık takvim görünümü geldi; bir güne tıklayınca o günün beyan ve ödemeleri açılır. Liste görünümü de duruyor.\nTevkifatlı alış faturası: Fişte satıcıya ödenen KDV ile sorumlu sıfatıyla KDV artık ayrı 191 satırlarına yazılır.\nBinek/ticari sorusu: Faturanın bütün kalemleri stok hesabına gidiyorsa (örneğin yedek parça alışı) artık sorulmaz.\nSGK 2026: Prime esas kazanç üst sınırı 297.270 TL, işveren kısa vade oranı %2,25 ve uzun vade oranı %12 olarak düzeltildi. İşçilik ve teşvik hesaplarınızı bu oranlarla yeniden kontrol edin.\nHız ve görünüm: Ayarlar daha hızlı açılır, sayfa değişirken eski yazı ekranda kalmaz, açık/koyu mod geçişinde renkler tam değişir.",
+  "surum": "1.9.18",
+  "url": "https://github.com/mrtzdmr16/musavir-masasi-guncelleme/releases/download/v1.9.18/MusavirMasasi_Kurulum_1.9.18.exe",
+  "sha256": "b410cf0a5cc878563b98d40d51b7d7f8ca5363e54a6b0872d37ba522f320c7ae",
+  "boyut": 233308078,
+  "notlar": "Ay Sonu Kontrol (yeni): Bütün mükellefler tek tabloda. Fatura, hesap bekleyen, banka, KDV, beyanname ve ödeme özeti yan yana; yeşil tamam, sarı bekliyor, kırmızı acil. Hücreye tıklayınca o firmanın ekranı açılır.\nDosyaları ana sayfaya bırakın: Fatura XML / ZIP, banka ekstresi ya da fiş fotoğrafını ana sayfaya sürükleyin. Program faturaları vergi numarasından firmasına ayırır ve doğru ekranı açar.\nKronos'ta tek listede seçim: Hesap bekleyen kalemler satıcı ve mal bazında tek listede. Aynı satıcının süngeri, verniği, tineri ayrı hesaba gider; seçiminiz sonraki aylarda hatırlanır.\nAy sonu özeti: Tahakkuklardan her mükellefe tek sayfalık ödeme özeti PDF'i hazırlanır. Kime gideceğini siz seçersiniz; WhatsApp mesajı hazır açılır ya da e-posta ile gönderilir.\nFirma faaliyeti: Üretim yapmayan firmada 730, hizmet vermeyen firmada 740 hesabı kendiliğinden seçilmez. Kronos'ta Seçenekler bölümünden değiştirebilirsiniz.\nDaha dikkatli eşleştirme: Adı yalnızca benzeyen farklı mallar artık birbirinin hesabını almaz, size sorulur.\nYenilenen ana sayfa: İş kartları, dosya bırakma alanı ve eksik mükellef kartlarını tek seferde açma. Kayıt adımı, faturalar işlendikçe kendiliğinden işaretlenir.\nDüzeltmeler: Dar pencerede sıkışan düğmeler, analiz ekranlarında dar sarılan bulgu başlıkları ve KURGAN mesaj metni düzeltildi.",
   "tarih": "2026-12-24"
  },
- "imza": "uRgvlVlVhmXeds9TocRrsGqmJsRBNuLe_sfmPMB7OvfIRb_4JShmr3ApVIlm5Yb16P6ETXtTBOxtTH4i1HmdDA"
+ "imza": "buKsSZ-wO68Izbu6M9LRvP4D7qS85tI5nExDa2Bj-6aC5bRxyaW3Tmg88evmXxG1quEisHOOtONdeHruDy85CA"
 }
